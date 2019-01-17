@@ -1,5 +1,5 @@
 
-Welcome to the WebUI Wiki home page!
+Welcome to the WebUI Wiki page!
 
 ## Calling API in Browser
 In order to call the API in a browser, a JavaScript script is used within an HTML file. The script is currently embedded into the HTML, but as we progress, all scripts will be in a JS folder. Below is the script used:
