@@ -2,12 +2,17 @@
 This crawler is intended to scrape event details from specified domains.
 
 ### Dependencies -
-Python - https://www.python.org/downloads/
-Pip - https://pip.pypa.io/en/stable/installing/
+Python - https://www.python.org/downloads/  
+Pip - https://pip.pypa.io/en/stable/installing/  
 Beautiful Soup 4 - https://www.crummy.com/software/BeautifulSoup/
 
 ### URL for crawling
 Current version is scraping "https://www.eventbrite.com/d/wa--seattle/disability/?page=1"
+
+### Running the crawler
+Make sure beautiful soup is installed before running.
+Once done just simply navigate to WebCrawler/browserCrawler and select browserCrawler.py
+A terminal should open and you will see printed messages indicating the queue, the link that is being stored, and if its being ignored.
 
 ### Example of output
 Following is the JSON generated -
