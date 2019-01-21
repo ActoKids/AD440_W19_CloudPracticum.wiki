@@ -1,6 +1,5 @@
 # Browser Crawler -
-This crawler is intended to scrape event details from specified domains.
-
+My task was to create a crawler that will scrape a website for useful information
 ### Dependencies -
 Python - https://www.python.org/downloads/  
 Pip - https://pip.pypa.io/en/stable/installing/  
