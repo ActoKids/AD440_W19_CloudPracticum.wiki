@@ -5,8 +5,8 @@ Python - https://www.python.org/downloads/
 Pip - https://pip.pypa.io/en/stable/installing/  
 Beautiful Soup 4 - https://www.crummy.com/software/BeautifulSoup/
 
-### URL for crawling
-Current version is scraping "https://www.eventbrite.com/d/wa--seattle/disability/?page=1"
+### How it works
+The URL :"https://www.eventbrite.com/d/wa--seattle/disability/?page=1" is used in conjunction with beautifulsoup to parse the html on the page. Once soup has been made it will look for additional links to crawl to for scraping. Each page is scanned looking for a Title, Description, Location, Price, and Date. Other links that are not relevant are ignored once it is determined so.
 
 ### Running the crawler
 Make sure beautiful soup is installed before running.
