@@ -4,6 +4,6 @@
 ## Login Screen (for Returning/Verified Users)
 ![Login](https://github.com/coultergeist/Acto-Kids/blob/master/2-login.jpg)
 ## Register New User
-[https://github.com/coultergeist/Acto-Kids/blob/master/3-register.JPG](Register)
+![register](https://github.com/coultergeist/Acto-Kids/blob/master/3-register.JPG)
 ## Events Page (Create/Update)
 ![create/update](https://github.com/coultergeist/Acto-Kids/blob/master/4-create-update.jpg)
