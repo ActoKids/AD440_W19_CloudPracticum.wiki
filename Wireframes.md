@@ -8,7 +8,7 @@
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/07-create-event.png)
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/08-create-event-cont.png)
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/09-edit-Event.png)
-![](https://github.com/coultergeist/Acto-Kids/blob/master/10-edit-event-cont.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/10-edit-Event-cont.png)
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/11-super-admin-dashboard.png)
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/12-super-admin-approve-event.png)
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/13-super-admin-deny-event.png)
