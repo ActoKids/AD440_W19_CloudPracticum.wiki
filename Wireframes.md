@@ -16,4 +16,6 @@
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/15-edit-profile.png)
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/16-about.png)
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/17-contact.png)
-
+![](https://github.com/coultergeist/Acto-Kids/blob/master/18-calendar.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/19-calendar-list.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/20-calendar-event-info.png)
