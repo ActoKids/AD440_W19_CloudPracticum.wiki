@@ -1,4 +1,3 @@
-# Login Page
 ## Login page for admin and organization. 
 
 The login page will allow super admin and organizations to login. After the user successfully login it will display the Dashboard. 
