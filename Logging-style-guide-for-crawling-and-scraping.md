@@ -1,6 +1,6 @@
 # Style guide for logging data
 ## Nomenclature 
-[crawler name] = the name of the crawler, designated by it's developer.
+[crawler name] = the name of the crawler, designated by it's developer. `<br>`
 [timestamp] = The timestamp used know when a lambda executes (on server time) to measure how fast a given lambda executes. Current timezone is Eastern Standard because we will be located in North Virginia.
 [UID] = UID that is stored in the database that we use to target websites, but not specific URLs
 [success]/[fail] = A success or fail message to be displayed to indicate if a given task succeeded.
