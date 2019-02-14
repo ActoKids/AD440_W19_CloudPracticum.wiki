@@ -1,4 +1,11 @@
 # Style guide for logging data
+## Ideal data we want to log
+1. Time of execution<br>
+2. Scraper and Crawler success or fail<br>
+3. Fixed and discovered urls<br>
+4. Errors that were throw during execution<br>
+
+
 ## Nomenclature 
 [crawler name] = the name of the crawler, designated by it's developer.<br>
 [timestamp] = The timestamp used know when a lambda executes (on server time) to measure how fast a given lambda executes. Current timezone is Eastern Standard because we will be located in North Virginia.<br>
