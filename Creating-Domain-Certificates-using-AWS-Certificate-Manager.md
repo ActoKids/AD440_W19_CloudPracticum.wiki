@@ -1,0 +1,10 @@
+![](https://github.com/coultergeist/Acto-Kids/blob/master/certificates/1-certificate-search.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/certificates/2-provision-cert.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/certificates/3-request-cert.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/certificates/4-add-domain.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/certificates/5-dns.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/certificates/6-confirm.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/certificates/7-pending.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/certificates/8-pending-2.png)
+
+Later, you must return to attach the certificates to the domain using [CloudFront](https://aws.amazon.com/premiumsupport/knowledge-center/cloudfront-https-requests-s3/) (~48 hours later)
