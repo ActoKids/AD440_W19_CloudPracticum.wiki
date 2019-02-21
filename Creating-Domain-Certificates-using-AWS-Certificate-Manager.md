@@ -15,4 +15,5 @@ Step 7
 Step 7 (con't)
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/certificates/8-pending-2.png)
 Step 8
+
 Later, you must return to attach the certificates to the domain using [CloudFront](https://aws.amazon.com/premiumsupport/knowledge-center/cloudfront-https-requests-s3/) (~48 hours later)
