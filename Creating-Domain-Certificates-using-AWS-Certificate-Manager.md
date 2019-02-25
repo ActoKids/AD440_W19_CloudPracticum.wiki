@@ -1,9 +1,9 @@
 ## Summary
 When issuing certificates to a custom domain, the following tasks must be completed as well:
 1) Issue certificates to the custom domain using AWS Certificate Manager
-2) Configure CloudFront to HTTPS requests (which is done in two steps: the intital and the second after 4-8 hours)
+2) Configure CloudFront to HTTPS requests (which is done in two steps: the initial and the second after 4-8 hours)
 3) Create CNAME records as an alternate CW route to custom domain 
-4) Configure Route 53 (R53) to handle domain routing
+4) You may wish to further configure with Route 53 (R53) to handle domain routing
 
 
 ### Task 1: Custom Domain Certificates
