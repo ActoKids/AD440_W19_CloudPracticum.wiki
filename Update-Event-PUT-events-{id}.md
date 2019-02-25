@@ -35,6 +35,6 @@ Start JSON Server
 json-server --watch db.json
 
 input the into the field 👍 
-https://user-images.githubusercontent.com/38090459/53325971-4f1d9000-3899-11e9-807f-c46810e4255a.JPG
+![](https://user-images.githubusercontent.com/38090459/53325971-4f1d9000-3899-11e9-807f-c46810e4255a.JPG)
 json file 👍 
-https://user-images.githubusercontent.com/38090459/53326064-855b0f80-3899-11e9-9251-fe7dac6de0be.JPG
+![](https://user-images.githubusercontent.com/38090459/53326064-855b0f80-3899-11e9-9251-fe7dac6de0be.JPG)
