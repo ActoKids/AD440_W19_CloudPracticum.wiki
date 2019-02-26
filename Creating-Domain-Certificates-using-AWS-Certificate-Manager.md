@@ -3,7 +3,8 @@ When issuing certificates to a custom domain, the following tasks must be comple
 1) Issue certificates to the custom domain using AWS Certificate Manager
 2) Configure CloudFront to HTTPS requests (which is done in two steps: the initial and the second after 4-8 hours)
 3) Create CNAME records as an alternate CW route to custom domain 
-4) You may wish to further configure with Route 53 (R53) to handle domain routing
+4) Testing - this is what the correct configurations look like from the DevOps dashboard
+5) You may wish to further configure with Route 53 (R53) to handle domain routing
 
 
 ### Task 1: Custom Domain Certificates
@@ -44,6 +45,13 @@ Step 3: Create distribution methods
 Step 4: CloudFront now enabled (viewable in CloudFront Dashboard)
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/07-cf-dashboard.png)
 
+### Task 4: Testing
+R53 and CNAME configuration
+![](https://github.com/coultergeist/Acto-Kids/blob/master/01-r53-cname-config.png)
 
-### Task 4
+CloudWatch Configuration
+![](https://github.com/coultergeist/Acto-Kids/blob/master/02-cw-config-1.png)
+![](https://github.com/coultergeist/Acto-Kids/blob/master/03-cw-config-2.png)
+
+### Task 5
 Configure [Route 53](https://aws.amazon.com/route53/) (R53)
