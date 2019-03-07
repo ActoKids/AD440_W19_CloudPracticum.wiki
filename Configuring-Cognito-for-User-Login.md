@@ -53,7 +53,23 @@
 2.3) Name Pool and identify Authentication rules
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/03-identity.png)
 
-2.4) _Awaiting Permission to complete Step 2_
+2.4) Set IAM Role and Role Name 
+![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/04-identity.png)
+
+2.5) The screen will appear next. Do NOT Download. Select Dashboard
+![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/05-identity.png)
+
+2.6) Once in Dashboard, Select "Edit Identity Pool"
+![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/06-identity.png)
+
+2.7) Set Roles and Pool IDs
+![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/07-identity.png)
+
+2.8) Confirm
+![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/08-identity.png)
+
+2.9) Success!
+![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/09-identity.png)
 
 
 ### Step 3: Update `config` file
