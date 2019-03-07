@@ -1,4 +1,6 @@
-
+Steps to 1box configuration
+Create s3 bucket
+Screen Shot 2019-03-06 at 6.08.27 PM.png
 
 
 
