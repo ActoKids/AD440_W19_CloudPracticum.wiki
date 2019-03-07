@@ -1,0 +1,1 @@
+Instructions on how to configure the filter input box.
