@@ -44,6 +44,16 @@
 ![](https://github.com/coultergeist/Acto-Kids/blob/master/cognito-manage/13.0-create-pool.png)
 
 ### Step 2: Manage Identity Pools
+2.1) Select Manage Identity Pool
+![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/01-identity.png)
+
+2.2) Create New Identity Pool
+![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/02-identity.png)
+
+2.3) Name Pool and identify Authentication rules
+![](https://github.com/coultergeist/Acto-Kids/blob/master/cog-identity/03-identity.png)
+
+2.4) _Awaiting Permission to complete Step 2_
 
 
 ### Step 3: Update `config` file
